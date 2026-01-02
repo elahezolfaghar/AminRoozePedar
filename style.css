@@ -1,0 +1,547 @@
+
+@media (min-width:1024px) and (max-width:2080px) { 
+    body {
+        background-color: #fff;
+        color: #d9005f;
+        font-family: Arial, Helvetica, sans-serif;
+        text-align: center;
+        padding: 50px;
+        background-image: url('set-bow-ties-mustaches.jpg');
+        background-size:350%;
+        background-repeat:no-repeat;
+        min-height: 100vh;
+        margin: 0%;
+        padding: 0%;
+        backdrop-filter: blur(3px);
+        }
+        h1 {
+            color: #2613b9;
+            font-size: 40px;
+            margin-bottom: 30px;
+        }
+        p {
+            font-size: 25px;
+            line-height: 1.6;
+            color: #000000;
+            font-style: oblique;
+            font-weight: bolder;
+            font-stretch: expanded;
+            text-shadow: 2px 2px 5px #cc0293 -2px -2px 5px brown,
+            2px 2px 5px #cc0293 -2px -2px 5px brown,
+            2px 2px 5px #cc0293 -2px -2px 5px brown;
+        }
+        h1,p{
+            text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+        }
+        .content{
+            width: 500px;
+            height: 1100px;
+            max-width: 1200px;
+            margin: 50px auto;
+            padding: 40px;
+            text-align: center;
+            
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0px 4px 8px rgb(1, 69, 27);
+        }
+        .pic{
+            width: 600px;
+            height: 600px;
+        }
+        .slider {
+            width: 80%;
+            max-width: 600px;
+            margin: 50px auto;
+            position: relative;
+            overflow: hidden;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        .slides {
+            display: flex;
+            width: 600px; /* به تعداد عکس‌ها بستگی دارد */
+            transition: transform 0.5s ease-in-out;
+        }
+
+        .slides img {
+            width: 100%;
+            flex-shrink: 0;
+            border-radius: 10px;
+        }
+
+        .buttons {
+            position: absolute;
+            top: 50%;
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            transform: translateY(-50%);
+        }
+
+        .buttons button {
+            background-color: rgba(0, 0, 0, 0.5);
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            cursor: pointer;
+            font-size: 18px;
+            transition: 0.3s;
+        }
+
+        .buttons button:hover {
+            background-color: rgba(0, 0, 0, 0.8);
+        }
+        
+        }
+
+    
+
+@media (min-width:896px) and (max-width:915px) {
+    body {
+        background-color: #fff;
+        color: #d9005f;
+        font-family: Arial, Helvetica, sans-serif;
+        text-align: center;
+        padding: 30px;
+        background-image: url('set-bow-ties-mustaches.jpg');
+        background-size: 350%;
+        background-repeat:no-repeat;
+        min-height: 100vh;
+        margin: 0%;
+        padding: 0%;
+        backdrop-filter: blur(3px);
+        }
+        h1 {
+            color: #ff3b3f;
+            font-size: 40px;
+            margin-bottom: 30px;
+        }
+        p {
+            font-size: 50px;
+            line-height: 1.6;
+            color: #5d5d5d;
+            font-style: oblique;
+            font-weight: bolder;
+            font-stretch: expanded;
+            text-shadow: 2px 2px 5px #cc0293 -2px -2px 5px brown,
+            2px 2px 5px #cc0293 -2px -2px 5px brown,
+            2px 2px 5px #cc0293 -2px -2px 5px brown;
+        }
+        }
+        h1,p{
+            text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+        }
+        .content{
+            width: 990px;
+            height: 900px;
+            max-width: 1000px;
+            margin: 50px auto;
+            padding: 40px;
+            text-align: center;
+            
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0px 4px 8px rgb(1, 69, 27);
+        }
+        .pic{
+            width: 600px;
+            height: 600px;
+        }
+        .slider {
+            width: 80%;
+            max-width: 600px;
+            margin: 50px auto;
+            position: relative;
+            overflow: hidden;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        .slides {
+            display: flex;
+            width: 300%; /* به تعداد عکس‌ها بستگی دارد */
+            transition: transform 0.5s ease-in-out;
+        }
+
+        .slides img {
+            width: 100%;
+            flex-shrink: 0;
+            border-radius: 10px;
+        }
+
+        .buttons {
+            position: absolute;
+            top: 50%;
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            transform: translateY(-50%);
+        }
+
+        .buttons button {
+            background-color: rgba(0, 0, 0, 0.5);
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            cursor: pointer;
+            font-size: 18px;
+            transition: 0.3s;
+        }
+
+        .buttons button:hover {
+            background-color: rgba(0, 0, 0, 0.8);
+        }
+        .prev {
+            left: 10px;
+            
+        }
+        .next {
+            right: 10px;
+        }
+    
+
+@media (min-width:915px) and (max-width:1024px) {
+    body {
+        background-color: #fff;
+        color: #d9005f;
+        font-family: Arial, Helvetica, sans-serif;
+        text-align: center;
+        padding: 50px;
+        background-image: url('set-bow-ties-mustaches.jpg');
+        background-size: 350%;
+        background-repeat:no-repeat;
+        min-height: 100vh;
+        margin: 0%;
+        padding: 0%;
+        backdrop-filter: blur(9px);
+        }
+        h1 {
+            color: #ff3b3f;
+            font-size: 40px;
+            margin-bottom: 30px;
+        }
+        p {
+            font-size: 30px;
+            line-height: 1.6;
+            color: #5d5d5d;
+            font-style: oblique;
+            font-weight: bolder;
+            font-stretch: expanded;
+            text-shadow: 2px 2px 5px #cc0293 -2px -2px 5px brown,
+            2px 2px 5px #cc0293 -2px -2px 5px brown,
+            2px 2px 5px #cc0293 -2px -2px 5px brown;
+        }
+        }
+        h1,p{
+            text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+        }
+        .content{
+            width: 900px;
+            height: 1500px;
+            max-width: 1200px;
+            margin: 50px auto;
+            padding: 40px;
+            text-align: center;
+            
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0px 4px 8px rgb(1, 69, 27);
+        }
+        .pic{
+            width: 600px;
+            height: 600px;
+        }
+        .slider {
+            width: 100%;
+            max-width: 600px;
+            margin: 50px auto;
+            position: relative;
+            overflow: hidden;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        .slides {
+            display: flex;
+            width: 100%; /* به تعداد عکس‌ها بستگی دارد */
+            transition: transform 0.5s ease-in-out;
+        }
+
+        .slides img {
+            width: 100%;
+            flex-shrink: 0;
+            border-radius: 10px;
+        }
+
+        .buttons {
+            position: absolute;
+            top: 50%;
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            transform: translateY(-50%);
+        }
+
+        .buttons button {
+            background-color: rgba(0, 0, 0, 0.5);
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            cursor: pointer;
+            font-size: 18px;
+            transition: 0.3s;
+        }
+
+        .buttons button:hover {
+            background-color: rgba(0, 0, 0, 0.8);
+        }
+    
+
+@media (min-width:667px) and (max-width:896px) {
+    body {
+        background-color: #fff;
+        color: #d9005f;
+        font-family: Arial, Helvetica, sans-serif;
+        text-align: center;
+        padding: 50px;
+        background-image: url('set-bow-ties-mustaches.jpg');
+        background-size: 350%;
+        background-repeat:no-repeat;
+        min-height: 100vh;
+        margin: 0%;
+        padding: 0%;
+        }
+        h1 {
+            color: #ff3b3f;
+            font-size: 40px;
+            margin-bottom: 30px;
+        }
+        p {
+            font-size: 30px;
+            line-height: 1.6;
+            color: #5d5d5d;
+            font-style: oblique;
+            font-weight: bolder;
+            font-stretch: expanded;
+            text-shadow: 2px 2px 5px #cc0293 -2px -2px 5px brown,
+            2px 2px 5px #cc0293 -2px -2px 5px brown,
+            2px 2px 5px #cc0293 -2px -2px 5px brown;
+        }
+        }
+        h1,p{
+            text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+        }
+        .content{
+            width: 1900px;
+            height: 1200px;
+            max-width: 1000px;
+            margin: 50px auto;
+            padding: 40px;
+            text-align: center;
+            
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0px 4px 8px rgb(1, 69, 27);
+        }
+        .pic{
+            width: 600px;
+            height: 600px;
+        }
+        .slider {
+            width: 100%;
+            max-width: 600px;
+            margin: 50px auto;
+            position: relative;
+            overflow: hidden;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        .slides {
+            display: flex;
+            width: 100%; /* به تعداد عکس‌ها بستگی دارد */
+            transition: transform 0.5s ease-in-out;
+        }
+
+        .slides img {
+            width: 100%;
+            flex-shrink: 0;
+            border-radius: 10px;
+        }
+
+        .buttons {
+            position: absolute;
+            top: 50%;
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            transform: translateY(-50%);
+        }
+
+        .buttons button {
+            background-color: rgba(0, 0, 0, 0.5);
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            cursor: pointer;
+            font-size: 18px;
+            transition: 0.3s;
+        }
+
+        .buttons button:hover {
+            background-color: rgba(0, 0, 0, 0.8);
+        }
+    
+
+@media (min-width:375px) and (max-width:667px) {
+    body {
+        background-color: #fff;
+        color: #d9005f;
+        font-family: Arial, Helvetica, sans-serif;
+        text-align: center;
+        padding: 50px;
+        background-image: url('set-bow-ties-mustaches.jpg');
+        background-size: 350%;
+        background-repeat:no-repeat;
+        min-height: 100vh;
+        margin: 0%;
+        padding: 0%;
+        backdrop-filter: blur(9px);
+        }
+        h1 {
+            color: #ff3b3f;
+            font-size: 25px;
+            margin-bottom: 30px;
+        }
+        p {
+            font-size: 15px;
+            line-height: 1.6;
+            color: #5d5d5d;
+            font-style: oblique;
+            font-weight: bolder;
+            font-stretch: expanded;
+            text-shadow: 2px 2px 5px #cc0293 -2px -2px 5px brown,
+            2px 2px 5px #cc0293 -2px -2px 5px brown,
+            2px 2px 5px #cc0293 -2px -2px 5px brown;
+        }
+        }
+        h1,p{
+            text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+        }
+        .content{
+            width: 1900px;
+            max-width: 567px;
+            height: 1200px;
+            margin: 50px auto;
+            padding: 40px;
+            text-align: center;
+            
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0px 4px 8px rgb(1, 69, 27);
+        }
+        .pic{
+            height: 370px;
+            width: 370px;
+        }
+    
+
+@media (min-width:412px) and (max-width:914px) {
+    body {
+        background-color: #fff;
+        color: #d9005f;
+        font-family: Arial, Helvetica, sans-serif;
+        text-align: center;
+        padding: 50px;
+        background-image: url('set-bow-ties-mustaches.jpg');
+        background-size: 370%;
+        background-repeat:no-repeat;
+        min-height: 100vh;
+        margin: 0%;
+        padding: 0%;
+        backdrop-filter: blur(9px);
+        }
+        h1 {
+            color: #ff3b3f;
+            font-size: 25px;
+            margin-bottom: 10px;
+            margin-top: 50px;
+        }
+        p {
+            font-size: 15px;
+            line-height: 1.6;
+            color: #5d5d5d;
+            font-style: oblique;
+            font-weight: bolder;
+            font-stretch: expanded;
+            text-shadow: 2px 2px 5px #cc0293 -2px -2px 5px brown,
+            2px 2px 5px #cc0293 -2px -2px 5px brown,
+            2px 2px 5px #cc0293 -2px -2px 5px brown;
+        }
+        }
+        h1,p{
+            text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+        }
+        .content{
+            width: 1900px;
+            max-width: 567px;
+            height: 1200px;
+            margin: 50px auto;
+            padding: 40px;
+            text-align: center;
+            
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0px 4px 8px rgb(1, 69, 27);
+        }
+        .pic{
+            height: 370px;
+            width: 370px;
+        }
+        .slider {
+            width: 60%;
+            max-width: 600px;
+            margin: 50px auto;
+            position: relative;
+            overflow: hidden;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        .slides {
+            display: flex;
+            width: 100%; /* به تعداد عکس‌ها بستگی دارد */
+            transition: transform 0.5s ease-in-out;
+        }
+
+        .slides img {
+            width: 100%;
+            flex-shrink: 0;
+            border-radius: 10px;
+        }
+
+        .buttons {
+            position: absolute;
+            top: 50%;
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            transform: translateY(-50%);
+        }
+
+        .buttons button {
+            background-color: rgba(0, 0, 0, 0.5);
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            cursor: pointer;
+            font-size: 18px;
+            transition: 0.3s;
+        }
+
+        .buttons button:hover {
+            background-color: rgba(0, 0, 0, 0.8);
+        }
+    
